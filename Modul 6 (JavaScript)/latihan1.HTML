@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Sederhana</title>
+</head>
+<body>
+    <h1>Kalkulator Sederhana</h1>
+    <input type="number" id="angka1" placeholder="Masukkan Angka Pertama">
+    <input type="number" id="angka2" placeholder="Masukkan Angka Kedua">
+    
+    <div>
+        <button onclick="hitung('jumlah')">+</button>
+        <button onclick="hitung('kurang')">-</button>
+        <button onclick="hitung('kali')">x</button>
+        <button onclick="hitung('bagi')">÷</button>
+    </div>
+    
+    <h2 id="hasil">Hasil: </h2>
+    
+    <script>
+        function hitung(operasi) {
+            var a = parseFloat(document.getElementById("angka1").value);
+            var b = parseFloat(document.getElementById("angka2").value);
+            var tampil = document.getElementById("hasil");
+            var hasil;
+
+            if (isNaN(a) || isNaN(b)) {
+            tampil.innerHTML = 'Masukkan kedua angka terlebih dahulu lalu tekan operasi yang ingin dilakuakn';
+            return;
+            }
+
+            if (operasi === 'jumlah') {
+                hasil = a + b;
+            } else if (operasi === 'kurang') {
+                hasil = a - b;
+            } else if (operasi === 'kali') {
+                hasil = a * b;
+            } else if (operasi === 'bagi') {
+                if (a === 0) {
+                    tampil.innerHTML = 'Tidak dapat membagi dengan nol!';
+                    return;
+                }
+                hasil = angka1 / angka2;
+            }
+            tampil.innerHTML = 'Hasil: ' + hasil;
+        }
+    </script>
+</body>
+</html>

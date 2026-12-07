@@ -1,0 +1,11 @@
+    .kotak {
+        background: #a9c8f0;
+    }
+    .label-kotak {
+        background: #f7f7f7;
+        padding: 8px 12px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        margin-bottom: 16px;
+    }

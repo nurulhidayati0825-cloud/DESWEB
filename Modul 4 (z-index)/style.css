@@ -1,0 +1,58 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    background: #3D1203;
+}
+
+.header{
+    background: rgba(0, 0, 0, 0.2);
+    padding: 6px 24px;
+    text-align: left;
+    color: white;
+    margin: 0px;
+    letter-spacing: 1px;
+    font: caption;
+    font-size: 24px;
+    text-transform: uppercase;
+}
+
+.menu{
+   background-color: #BA3D03;
+   padding: 10px; 
+   position: sticky;
+   top: 0;
+   z-index: 999;
+}
+
+.menu a{
+    color: #E8C580;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: inline-block ;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.menu a:hover{
+    background-color: rgba(0,0,0,15);
+}
+.video-container{
+    position: relative;
+    z-index: -1;
+    top: 0px;
+}
+
+.video-container iframe{
+    width: 100%;
+    height: 90vh;
+}
+
+.content{
+    color: #E8C580;
+    padding: 0px 24px;
+    text-align: justify;
+    font-size: 20px;
+    background: #BA3D03;
+    position: relative;
+    z-index: 1;
+}

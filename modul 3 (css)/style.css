@@ -1,0 +1,76 @@
+/* Styling untuk Header Utama */
+.header-utama {
+    margin: 10px 15px;
+    padding: 5px 0;
+    background: #005f73;
+    border-radius: 15px;
+}
+
+.header-utama h1 {
+    color: rgb(0, 238, 255);
+    text-align: center;
+    font-family: sans-serif;
+}
+
+/* Styling untuk Container Utama (Grid) */
+.container-grid {
+    margin: 10px 15px;
+    padding: 10px;
+    background: #0a192f;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: 12px;
+    border-radius: 15px;
+}
+
+/* Styling untuk Sidebar (Kolom Kiri) */
+.sidebar {
+    margin: 10px;
+    padding: 0 10px;
+    background: #005f73;
+    grid-column: 1 / span 3;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding: 10px;
+}
+
+.sidebar li {
+    margin: 10px 0;
+    background: cyan;
+    padding: 10px;
+}
+
+/* Styling untuk Konten Utama (Kolom Kanan) */
+.konten-utama {
+    margin: 10px;
+    background: #005f73;
+    grid-column: 4 / span 9;
+}
+
+.konten-utama img {
+    float: right;
+    display: block;
+    margin: 0 auto;
+    width: 30%;
+}
+
+.teks-paragraf {
+    padding: 10px;
+    color: cyan;
+}
+
+/* Styling untuk Footer (Bawah) */
+.footer-bawah {
+    margin: 10px 15px;
+    padding: 5px 0;
+    background: #03045e;
+    border-radius: 15px;
+}
+
+.footer-bawah h3 {
+    color: #00d2d3;
+    text-align: center;
+    font-family: monospace;
+}
